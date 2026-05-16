@@ -1,0 +1,15 @@
+[package]
+name = "bm25-rerank"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "BM25 reranker for RAG: in-memory term-frequency reranking against a small candidate set. Stateless, zero deps."
+authors = ["Mukunda Rao Katta <mukunda.vjcs6@gmail.com>"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/MukundaKatta/bm25-rerank"
+homepage = "https://github.com/MukundaKatta/bm25-rerank"
+documentation = "https://docs.rs/bm25-rerank"
+readme = "README.md"
+keywords = ["bm25", "rerank", "rag", "retrieval", "search"]
+categories = ["algorithms", "text-processing"]
+exclude = [".github/*", "target/*"]
